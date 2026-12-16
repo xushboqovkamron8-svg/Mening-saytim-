@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Mini Saytim</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+        .avatar {
+            width: 90px;
+            height: 90px;
+            background: #00d2ff;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 36px;
+            font-weight: bold;
+            color: #1e1e2f;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+        p {
+            font-size: 14px;
+            color: #cccccc;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        .links a {
+            display: block;
+            background: #00d2ff;
+            color: #1e1e2f;
+            text-decoration: none;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .links a:hover {
+            background: #00a8cc;
+            transform: scale(1.02);
+        }
+        button {
+            margin-top: 15px;
+            background: transparent;
+            border: 1px solid #00d2ff;
+            color: #00d2ff;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+        }
+        button:hover {
+            background: #00d2ff;
+            color: #1e1e2f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="avatar">A</div>
+        <h1>Assalomu alaykum! Kamron</h1>
+        <p>Bu mening MT Manager yordamida telefonda yaratgan birinchi mini veb-saytim.</p>
+        
+        <div class="links">
+            <a href="https://t.me/" target="_blank">Telegram kanalim</a>
+            <a href="https://instagram.com/" target="_blank">Instagram sahifam</a>
+        </div>
+
+        <button onclick="xabarChiqar()">tugma </button>
+    </div>
+
+    <script>
+        function xabarChiqar() {
+            alert("Saytimga xush kelibsiz! Kod muvaffaqiyatli ishlayapti.");
+        }
+    </script>
+
+</body>
+</html>
